@@ -2,6 +2,8 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+Requires Node.js 20.9 or newer (Next.js 16 minimum). The version is pinned in `package.json` `engines`, which Nixpacks reads when deploying; without it Nixpacks defaults to Node 18 and the build fails.
+
 First, run the development server:
 
 ```bash
