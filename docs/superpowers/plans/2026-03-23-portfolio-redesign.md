@@ -1,7 +1,5 @@
 # Portfolio Redesign Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
-
 **Goal:** Redesign the portfolio from a single-page cosmic theme to a multi-page Stitch-themed site with Home (bento grid), Projects, Experience, and Contact pages.
 
 **Architecture:** Clean slate component structure replacing `themes/cosmic/`. Four Next.js App Router pages sharing Navbar + Footer. Data driven by updated `resume.ts`. Stitch design tokens via Tailwind CSS 4 custom theme.
